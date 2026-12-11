@@ -3,7 +3,7 @@
 
 Developer / Publisher | CSA Studios
 Genre | Tactical FPS, Shooter, Action, FPS
-Engine | Unreal Engine 5 (currently 5.7.4)
+Engine | Unreal Engine 5 (currently 5.8.4)
 Platforms | Windows, Linux
 Status | In development (Early Access builds on itch.io)
 Languages | English, Turkish
